@@ -1,5 +1,7 @@
-# $\color{#3F49A4}{\text{🌱 Pharmacological and Metabolic Modulation of Biological Oscillators: A Hypothesis of Dynamical-State Entrainment}}$
->$\color{#4A7023}{\text{Can coordinated neurotrophic signaling increase neuronal resilience to viral perturbation by stabilizing host-cell regulatory networks?}}$
+## $\color{#3F49A4}{\text{🌱 Pharmacological and Metabolic Modulation of Biological Oscillators:}}$ $\color{#3F49A4}{\text{A Hypothesis of Dynamical-State Entrainment}}$
+
+> $\color{#4A7023}{\text{Can coordinated neurotrophic signaling increase neuronal resilience to viral perturbation}}$
+> $\color{#4A7023}{\text{by stabilizing host-cell regulatory networks?}}$
 
 I propose that certain pharmacological compounds may influence biological systems not simply by increasing or decreasing activity, but by modifying the underlying dynamical conditions that regulate cellular behavior.
 
